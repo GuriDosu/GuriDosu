@@ -6,7 +6,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-- 🎓 Estudante na Unipar (3/4).
+- 🎓 Estudante na Unipar (4/4).
 - 📍 A codificar a partir de Paranavai, PR.
 - 🚀 Atualmente a focar-me no ecossistema web e back-end, explorando a fundo **C#, ASP.NET, Angular e TypeScript**.
 - 🔭 A desenvolver e a aplicar os meus conhecimentos na prática através da **FinalcialControl.API**.
